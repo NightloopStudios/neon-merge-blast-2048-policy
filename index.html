@@ -373,7 +373,7 @@
             <div class="meta-strip">
                 <div class="meta-item">Application: <strong>Neon Merge Blast 2048</strong></div>
                 <div class="meta-item">Developer: <strong>Nightloop Studios</strong></div>
-                <div class="meta-item">Effective Date: <strong>November 2026</strong></div>
+                <div class="meta-item">Effective Date: <strong>December 2026</strong></div>
                 <div class="meta-item">Platform: <strong>Google Play Store</strong></div>
             </div>
         </header>
@@ -428,11 +428,11 @@
             <p>To deliver seamless arcade progression, high-score leaderboards, and session continuation, <em>Neon Merge Blast 2048</em> utilizes private, device-sandboxed storage mechanisms provided by the Android Operating System:</p>
             <ul>
                 <li><strong>Android Room Database / SQLite:</strong> Stores local high scores, player rankings, arcade session timestamps, and custom player arcade nicknames entered into the game client.</li>
-                <li><strong>Android SharedPreferences / DataStore:</strong> Stores user-selected gameplay preferences, audio toggles (sound effects and synthesized synth music volume), high-score records, and powerup inventory balances (Bomb and Zap items).</li>
+                <li><strong>Android SharedPreferences:</strong> Stores user-selected gameplay preferences, audio toggles (sound effects and synthesized synth music volume), high-score records, and powerup inventory balances (Bomb and Zap items).</li>
                 <li><strong>WebView Local Storage:</strong> HTML5 / Phaser engine caches game asset textures, responsive UI states, and active board matrix grids on the local device runtime.</li>
             </ul>
             <div class="highlight-box">
-                <strong>Crucial Architecture Guarantee:</strong> All local database entries remain entirely confined to the application's isolated sandboxed storage directory (`/data/data/com.example/` or equivalent package root). This data is never synchronized to cloud servers, external drives, or third-party servers.
+                <strong>Crucial Architecture Guarantee:</strong> All local database entries remain entirely confined to the application's isolated sandboxed storage directory (`/data/data/com.aistudio.neonmergeblast.kbdfxp/` or equivalent package root). This data is never synchronized to cloud servers, external drives, or third-party servers.
             </div>
         </div>
 
@@ -465,7 +465,7 @@
             <ul>
                 <li>We strictly comply with the <strong>Children's Online Privacy Protection Act (COPPA)</strong> and Google Play Families Policies.</li>
                 <li>The application does not collect, request, process, or transmit personal data from children under the age of 13 (or under the applicable age of digital consent in any respective jurisdiction).</li>
-                <li>The game does not include behavioral targeting, social network sharing, direct-messaging chat rooms, or behavioral tracking hooks that could facilitate child identity discovery.</li>
+                <li>The game does not include behavioral targeting, integrated social network SDKs, automated social sharing, direct-messaging chat rooms, or behavioral tracking hooks that could facilitate child identity discovery (any score sharing uses Android's native user-initiated share sheet).</li>
             </ul>
             <p>If a parent or guardian believes their child has somehow provided personal data through external correspondence, please contact us immediately so we can promptly inspect and delete any records from our support inbox.</p>
         </div>
